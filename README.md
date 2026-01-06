@@ -24,3 +24,6 @@ Python, Pandas, Scikit-learn, XGBoost
 SHAP, LIME, Seaborn, Matplotlib
 
 Purpose: This project aims to combine high predictive performance with human-understandable explanations, making fraud detection models more trustworthy, regulatory-compliant, and actionable for financial institutions.
+
+Link of research paper:
+https://ijsrem.com/download/explainable-ai-for-fraud-detection-in-financial-transactions
